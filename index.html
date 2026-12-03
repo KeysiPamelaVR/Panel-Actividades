@@ -7,64 +7,58 @@
     <title>Panel de actividades</title>
 </head>
 <body> 
-    <header class="barra">
-        <h1>Panel de actividades</h1>
-        <nav>
-            <a href="#tareas">Tareas</a>
-            <a href="#nuevas">Nuevas tareas</a>
-        </nav>
-    </header>
+
+        <header class="barra">
+            <h1>Panel de actividades</h1>
+            <nav>
+                <a href="#tareas">Tareas</a>
+                <a href="#nuevas">Nuevas tareas</a>
+            </nav>
+        </header>
     
-    <main>
-        <section id="tareas">
-            <h2>Tareas de hoy</h2>
-            <p>Estas son las tareas pendientes.</p>
-            <ul class="lista-tareas">
-                <li class="tarjeta-actividad">
-                    Comprar cafe
-                    <span class="badge-prioridad">Alta</span>
-                </li>
+        <main>
+            <section id="tareas">
+                <h2>Tareas de hoy</h2>
+                <p>Estas son las tareas pendientes.</p>
+                <ul id="lista-tareas" class="lista-tareas"></ul>      
+            </section>
+            <section id="nuevas">
+                <h2>Nueva Tarea</h2>
     
-                <li class="tarjeta-actividad">
-                    Preparar el informe
-                    <span class="badge-prioridad">Media</span>
-                </li>
-            </ul>
-        </section>
+                <form id="formulario">
+                    <label for="titulo">Titulo de la tarea</label>
+                    <input type="text" id="titulo" required maxlength="80">
     
-        <section id="nuevas">
-            <h2>Nueva Tarea</h2>
+                    <br>
     
-            <form action="">
-                <label for="titulo">Titulo de la tarea</label>
-                <input type="text" id="titulo" required maxlength="80">
+                    <label for="descripcion">Descripción</label>
+                    <br>
+                    <textarea id="descripcion" cols="30" rows="10"></textarea>
     
-                <br>
+                    <br><br>
     
-                <label for="descripcion">Descripción</label>
-                <br>
-                <textarea id="descripcion" cols="30" rows="10"></textarea>
-    
-                <br><br>
-    
-                <label for="prioridad">Prioridad</label>
-                <select id="prioridad">
-                    <option value="Baja">Baja</option>
-                    <option value="Media">Media</option>
-                    <option value="Alta">Alta</option>
-                </select>
-    
-                <br><br>
-    
-                <button>Crear Tarea</button>
-            </form>
-        </section>
-    </main>
-    
-    <footer>
-        <p>Panel de actividades, hecho con HTML</p>
-    </footer>
+                    <label for="prioridad">Prioridad</label>
+                    <select id="prioridad">
+                        <option value="baja">Baja</option>
+                        <option value="media">Media</option>
+                        <option value="alta">Alta</option>
+                    </select>
+
+                    <br><br>
+
+                    <button type="submit">Crear Tarea</button>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>Panel de actividades, hecho con HTML</p>
+        </footer>
+
+        <form id="form-tarea">
+          </form>
+          <p id="aviso"></p>
 
     <script src="index.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
